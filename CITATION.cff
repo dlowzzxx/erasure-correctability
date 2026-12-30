@@ -1,12 +1,22 @@
 cff-version: 1.2.0
-message: "If you cite this work, please use the following metadata."
+message: "If you cite this work, please use the preferred citation below."
 title: "Erasure correctability and stabilizer entropy under local unitaries"
 authors:
   - given-names: Erin
     family-names: Krasniqi
     orcid: "https://orcid.org/0009-0008-0051-4163"
     affiliation: "Rochester Institute of Technology, RIT Kosovo"
-type: article
 version: "2"
 date-released: 2026-12-21
 url: "https://erin-krasniqi.github.io/articles/protecting-quantum-magic/"
+preferred-citation:
+  type: unpublished
+  title: "Erasure correctability and stabilizer entropy under local unitaries"
+  authors:
+    - given-names: Erin
+      family-names: Krasniqi
+      orcid: "https://orcid.org/0009-0008-0051-4163"
+      affiliation: "Rochester Institute of Technology, RIT Kosovo"
+  year: 2026
+  notes: "Author-hosted article, v2, 21 December 2026"
+  url: "https://erin-krasniqi.github.io/articles/protecting-quantum-magic/v2.pdf"
